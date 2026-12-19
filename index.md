@@ -155,3 +155,11 @@ Fateci sapere se riuscite a esserci entro il <b>15 Dicembre 2026</b>.
 </p>
 
 <p class="fallback-link"> <small>Problemi con il pulsante? Copia questo indirizzo nel browser:<br> <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUJYT-1hbSk9x7GJhoa7qoGy_GfjgUeOtGENjz5zzS-SkOIA/viewform">https://docs.google.com/forms/d/e/1FAIpQLSfUJYT-1hbSk9x7GJhoa7qoGy_GfjgUeOtGENjz5zzS-SkOIA/viewform</a></small> </p>
+
+## <span style="font-size:0.55em; vertical-align:middle">🔒</span> Lista partecipanti {#lista}
+
+Area riservata agli sposi.
+
+<p style='text-align: center'>
+{% include button.html text="<b>🔒 Apri la lista</b>" link="https://drive.google.com/file/d/1Iq7TVD4c8d2jpS_ZRHNHamBc28SDcQxM/view" %}
+</p>
